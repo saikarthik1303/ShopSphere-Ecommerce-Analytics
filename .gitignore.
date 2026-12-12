@@ -1,8 +1,10 @@
 
 # Python virtual environment
 .venv/
-venv/
-env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
 
 # Python cache
 __pycache__/
